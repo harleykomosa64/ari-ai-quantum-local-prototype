@@ -14,3 +14,7 @@ Explore whether a local-first AI assistant concept — with "quantum" treated on
 1. State one testable hypothesis and a stop/continue criterion.
 2. Build the smallest local test; measure honestly, including failures.
 3. Decide from evidence whether to continue, revise, or stop.
+
+## Live interactive prototype
+
+[Interactive demo](https://muse.ai/s/quantum-local-ai-prototype-xzh7exgxlmlb8xl/XfAh32DuhdyRi8vTSlNEXoycrC1ISgM65gmBkFSgXA0)
